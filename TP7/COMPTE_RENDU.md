@@ -208,7 +208,7 @@ Le fichier `docs/adr/006-deploiement.md` n'existe pas encore dans le dépôt; d'
 ## 8. Le rendu Git
 
 - Lien de la pull request : aucune pull request n'a été créée; les changements ont été poussés directement sur `main`.
-- La CI est verte sur la pull request : sans objet (pas de pull request); le dernier run sur `main` est [vert](https://github.com/Aya-Najim/TP/actions/runs/49856492365).
+- La CI est verte sur la pull request : sans objet (pas de pull request); le run qui a validé le commit de code `46a67c2` est [vert](https://github.com/Aya-Najim/TP/actions/runs/49856492365). Le run déclenché par ce compte rendu est en cours.
 - Le tag `tp7` existe sur GitHub : non (aucun tag n'est publié).
 - `git status` avant le commit : `.env`, `models/`, `logs/` ou `data/*.csv` apparaissaient-ils ? non; ces chemins sont ignorés par `.gitignore`.
 
